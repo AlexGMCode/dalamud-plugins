@@ -5,7 +5,7 @@
     "InternalName": "ArtisanPrototype",
     "Punchline": "A 'simple' crafting plugin.",
     "Description": "The all-in-one crafting plugin.",
-    "AssemblyVersion": "4.0.5.29",
+    "AssemblyVersion": "5.0.0.3",
     "RepoUrl": "https://github.com/AlexGMCode/ArtisanPrototype",
     "ApplicableVersion": "any",
     "Tags": [
@@ -15,7 +15,7 @@
     "IconUrl": "https://s3.puni.sh/media/plugin/6/icon-3h8wd5b9qr.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AlexGMCode/dalamud-plugins/main/dist/ArtisanPrototype/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AlexGMCode/dalamud-plugins/main/dist/ArtisanPrototype/latest.zip",
-    "Changelog": "- Make base UI elements easier to read.",
+    "Changelog": "- Check out the \"What's new\" button in the main window for details.",
     "IsHide": false,
     "IsTestingExclusive": false
   }
